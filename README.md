@@ -1,16 +1,14 @@
-## Hi there 👋
+# Sercan Sari
+AI Automation Engineer in Ausbildung | KI-Lösungen für KMU
 
-<!--
-**socilix/socilix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Digital marketing, sales and business operations experience — now building practical AI automation for local businesses.
 
-Here are some ideas to get you started:
+## Focus
+- Python · APIs · n8n · RAG · AI Agents
+- Lead generation, WhatsApp/CRM and review automation
+- Marketing automation with Meta & Google
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects in progress
+- Jeweler lead & WhatsApp catalog automation
+- Google review response automation
+- Appointment & FAQ assistant for local services
