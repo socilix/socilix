@@ -1,4 +1,4 @@
-# Sercan Sari
+Socilix
 AI Automation Engineer in Ausbildung | KI-Lösungen für KMU
 
 Digital marketing, sales and business operations experience — now building practical AI automation for local businesses.
